@@ -1,6 +1,6 @@
 cask "viewbus" do
-  version "1.1.1"
-  sha256 "e427cdda8982e3e2eb497bee92ef1f312321164eb99defd97c001cece0b3cd51"
+  version "1.2.0"
+  sha256 "4627da5c8aee78c365b8835a0b3cab967008f92b21531a5149118422703847bb"
 
   url "https://github.com/haakofli/viewbus-site/releases/download/v#{version}/ViewBus_#{version}_aarch64.dmg"
   name "ViewBus"
